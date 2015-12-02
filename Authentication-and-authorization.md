@@ -40,4 +40,4 @@ When your account is authorized by the admin, you will see a small dashboard wit
 
 Or just type that URL in your preferred browser:
 
-```https://gbif.sibbr.gov.br/api/v1.2/recursos?token={VALID_TOKEN}```
+``` https://gbif.sibbr.gov.br/api/v1.2/recursos?token={VALID_TOKEN} ```
