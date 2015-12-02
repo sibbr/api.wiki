@@ -2,7 +2,7 @@ The basic idea behind this is to provide minimum security restrictions to avoid 
 
 This means that the API depends on a user access system. Users must go through the following process if they intend to access all data provided:
 
-1) Create an account ([register])(https://gbif.sibbr.gov.br/api/v1.2/registrar)
+1) Create an account ( [register] )(https://gbif.sibbr.gov.br/api/v1.2/registrar)
 
 The users interested in using the API should request a user account by registering with an e-mail as user name and a valid password.
 
