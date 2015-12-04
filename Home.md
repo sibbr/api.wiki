@@ -13,7 +13,7 @@ The purpose of this tool is to provide a simplified public access to the data th
 
 ## Overview
 
-The API - Application Program Interface - has a basic **authentication and authorization** system that depends on a user/password login. Once properly identified, each user has access to a dashboard that always displays a valid token for the user to access data.
+The API - Application Program Interface - has a basic [authentication and authorization](https://github.com/sibbr/api/wiki/Authentication-and-authorization) system that depends on a user/password login. Once properly identified, each user has access to a dashboard that always displays a valid token for the user to access data.
 
 The tokens expire after 7 days from creation. After that, the next time the user logs in to its dashboard, a new valid token will be available for the next 7 days, and so on.
 
@@ -28,3 +28,5 @@ The admin account can list all users, authorized and unauthorized. Given a user 
 After authorization is granted to the user, the system will provide the user with a valid token every time the user logs in.
 
 **Note: the token expiring rules apply to both regular and admin users.**
+
+Please refer to the [Setup](https://github.com/sibbr/api/wiki/Setup) page for further information on how to start setting up an API instance!
