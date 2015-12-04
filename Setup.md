@@ -5,7 +5,7 @@
    - Clone this project's repository
 
    ```git clone https://github.com/sibbr/api/```
-- Generate database authentication structure
+- Generate authentication database structure
 - Configure database connection
    - Edit DatabaseConnection.java file to provide connection information to the database
 - Configure certificate information for SSL
