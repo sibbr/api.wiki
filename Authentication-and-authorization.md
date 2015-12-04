@@ -39,7 +39,7 @@ So, for example, for a list of all resources available, a user should do:
 
 When your account is authorized by the admin, you will see a small dashboard with your valid token:
 
-```curl -X GET https://gbif.sibbr.gov.br/api/v1.2/recursos?token={VALID_TOKEN} -k```
+```curl -k -X GET https://gbif.sibbr.gov.br/api/v1.2/recursos?token={VALID_TOKEN}```
 
 Or just type that URL in your preferred browser:
 
