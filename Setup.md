@@ -10,7 +10,9 @@
    - Edit [DatabaseConnection.java](https://github.com/sibbr/api/blob/dev/src/main/java/br/gov/sibbr/api/db/DatabaseConnection.java#L31) file to provide connection information to the database
 - Configure certificate information for SSL
    - Edit application.properties file to provide ssl server information
-- Build the project
+- Build the project. On the command line:
+
    ```mvn clean package```
-- Run the application
+- Run the application. On the command line:
+
    ```java -jar api-{version}.jar```
