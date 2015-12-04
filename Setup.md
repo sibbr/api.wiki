@@ -11,7 +11,7 @@
 - Configure certificate information for SSL
    - Edit application.properties file to provide ssl server information
 
-** Note: ** the default SSL port used is 8444.
+**Note:** the default SSL port used is 8444.
 
 - Build the project. On the command line:
 
