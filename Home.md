@@ -4,6 +4,15 @@ Here you will find informations about approach, logic, architecture, requirement
 
 The purpose of this tool is to provide a simplified public access to the data that feeds the [SiBBr Biodiversity Explorer](http://gbif.sibbr.gov.br/explorador), from a PostgreSQL database. The database schema is provided by the [liger-data-access](https://github.com/WingLongitude/liger-data-access/) tool. The data that is persisted on the database is collected and indexed by the [lontra-harvester](https://github.com/WingLongitude/lontra-harvester/) tool.
 
+## Dependencies
+* PostgreSQL (v9.3+)
+* Spring Boot (v1.2.5)
+* Jackson (v0.9.5)
+* Java (v1.7)
+* Maven (v3.0.5)
+
+## Overview
+
 The API - Application Program Interface - has a basic **authentication and authorization** system that depends on a user/password login. Once properly identified, each user has access to a dashboard that always displays a valid token for the user to access data.
 
 The tokens expire after 7 days from creation. After that, the next time the user logs in to its dashboard, a new valid token will be available for the next 7 days, and so on.
