@@ -1,4 +1,7 @@
-The basic idea behind this is to provide minimum security restrictions to avoid harmful use of the API.
+The basic idea behind this is to provide minimum security restrictions to avoid harmful use of the API. This depends on two basic premises:
+
+* Authentication - Ensure a user is who he says he is. This is provided by regular e-mail/password identification.
+* Authorization - Ensure a user only has access to the things he is allowed to access. This is granted by the token verification and the differentiation between [user roles/states]().
 
 This means that the API depends on a user access system. Users must go through the following process if they intend to access all data provided:
 
