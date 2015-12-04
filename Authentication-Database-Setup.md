@@ -1,11 +1,13 @@
 In order to create the database structure required to support the API, follow these steps:
 
-1. Create the database:
+1. Create the database. On psql:
 
    ```create database dataportal_auth```
-2. Grant user permission to your database user:
+
+2. Grant user permission to your database user. On psql:
 
    ```grant all privileges on database dataportal_auth to user {YOUR_USER}```
+
 3. Run in a command line:
 
 ```
