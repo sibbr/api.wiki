@@ -5,9 +5,9 @@
    - Clone this project's repository
 
    ```git clone https://github.com/sibbr/api/```
-- Generate authentication database structure
+- [Generate authentication database structure](https://github.com/sibbr/api/wiki/Authentication-database-setup)
 - Configure database connection
-   - Edit DatabaseConnection.java file to provide connection information to the database
+   - Edit [DatabaseConnection.java](https://github.com/sibbr/api/blob/dev/src/main/java/br/gov/sibbr/api/db/DatabaseConnection.java#L31) file to provide connection information to the database
 - Configure certificate information for SSL
    - Edit application.properties file to provide ssl server information
 - Build the project
