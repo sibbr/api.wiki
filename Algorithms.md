@@ -1,8 +1,9 @@
-##Registration page##
+##Registration page
 
 User provides e-mail and a password. Only a **generated hash of the password** and a pseudo-randomly generated password md5 hash salt will be stored in the database.
 
-###Password hashing algorithm###
+###Password hashing algorithm
+
     1. Grab passwordfrom input form
        1.1 If the password has more than 7 characters, proceed.
        1.2 Exception flow - User has less than 8 characters, display error message. Exit flow.
