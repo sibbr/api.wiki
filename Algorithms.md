@@ -11,8 +11,7 @@ User provides e-mail and a password. Only a **generated hash of the password** a
        1.4 Exception flow - Passwords don't match, display error message. Exit flow.
     2. Hash the password with a sha256 algorithm.
     3. Generate a pseudo-random md5 salted hash.
-    4. The password hash from step 2. is concatenated with the salt hash from step 3.:
-       ```newPassword = sha256hashedPassword + md5SaçtedHash```
+    4. The password hash from step 2. is concatenated with the salt hash from step 3.
     5. The string from step 4. is hashed once more with sha256 to provide the **final password hash**.
     6. The resulting hash from step 5. is stored as **password** on the database.
     7. The salt from step 3. is stored as **salt** on the database.
