@@ -2,7 +2,7 @@ Welcome to the SiBBr API wiki!
 
 Here you will find informations about approach, logic, architecture, requirements, configuration, instantiation and implementation details about this project.
 
-The purpose of this tool is to provide a simplified public access to the data that feeds the [SiBBr Biodiversity Explorer](http://gbif.sibbr.gov.br/explorador), from a PostgreSQL database. The database schema is provided by the [liger-data-access](https://github.com/WingLongitude/liger-data-access/) tool. The data that is persisted on the database is collected and indexed by the [lontra-harvester](https://github.com/WingLongitude/lontra-harvester/) tool.
+The purpose of this tool is to provide a simplified public access to the data that feeds the [SiBBr Biodiversity Explorer](http://gbif.sibbr.gov.br/explorador), from a PostgreSQL database. The database schema is provided by the [liger-data-access](https://github.com/WingLongitude/liger-data-access/) tool. The occurrence data that is persisted on the explorer database is collected and indexed by the [lontra-harvester](https://github.com/WingLongitude/lontra-harvester/) tool.
 
 ## Dependencies
 * PostgreSQL (v9.3+)
