@@ -1,4 +1,4 @@
-##In order to build and run the API, you need to fill the basic requirements:
+###In order to build and run the API, you need to fill the basic requirements:
 
 - Create a database using [lontra-harvester instructions](https://github.com/WingLongitude/lontra-harvester/wiki/Command-Line-usage#database-creation), based on Liquibase and [liger-data-access](https://github.com/WingLongitude/liger-data-access);
 - Populate your database using lontra-harvester tool connected to IPT instances in order to harvest and index DwC-A data;
